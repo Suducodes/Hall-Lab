@@ -6,6 +6,7 @@ export function runDemo(app: App, name: string) {
   stage.manual = true;
   switch (name) {
     case 'bench': stage.advance(1.5); break;
+    case 'card': document.body.classList.add('clean'); stage.advance(1.5); break;
     case 'probe': app.setZoom('probe', false); stage.advance(2.5); break;
     case 'open': st.set((s) => { s.explode = true; }, 'ui'); stage.advance(2.5); break;
     case 'crystal': app.setTab('inside'); app.setZoom('crystal', false); stage.advance(0.5); break;
